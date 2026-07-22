@@ -255,7 +255,7 @@ HunyuanWorld-Mirror achieves state-of-the-art performance across multiple 3D per
   <img src="assets/num-prior.png">
 </p>
 
-For the other tasks, refer to the [technique report](https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf) for detailed performance comparisons.
+For the other tasks, refer to the [technical report](https://3d-models.hunyuan.tencent.com/world/worldMirror1_0/HYWorld_Mirror_Tech_Report.pdf) for detailed performance comparisons.
 
 ## 📑 Open-Source Plan
 
